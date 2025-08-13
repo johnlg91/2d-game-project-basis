@@ -1,6 +1,10 @@
-[gd_scene load_steps=2 format=3 uid="uid://cquufsfqp6mr3"]
+[gd_scene load_steps=3 format=3 uid="uid://cquufsfqp6mr3"]
 
-[ext_resource type="Script" uid="uid://bagkcktka3444" path="res://scenes/scripts/main.gd" id="1_elqb8"]
+[ext_resource type="Script" uid="uid://bagkcktka3444" path="res://scripts/main.gd" id="1_elqb8"]
+[ext_resource type="PackedScene" uid="uid://cvgnt0823fbm0" path="res://scenes/Character.tscn" id="2_rvslj"]
 
 [node name="Main" type="Node2D"]
 script = ExtResource("1_elqb8")
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("2_rvslj")]
+position = Vector2(968, 1034)
